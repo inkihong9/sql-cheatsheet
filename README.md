@@ -21,7 +21,7 @@ sequences the records returned by query based on a specified column(s), can be i
 ## `WHERE`
 indicates the condition for a filter
 
-### types of filters
+# types of filters
 * comparison operators
   * `=` - equals
   * `>` - greater than
@@ -33,7 +33,7 @@ indicates the condition for a filter
   * `%` substitutes for any number of other characters
   * `_` only substitutes for one other character
   * see below table for example:
-* conditional operators
+* logical operators
   * `AND`
   * `OR`
   * `NOT`
@@ -62,3 +62,25 @@ specifies that either condition can be met
 
 ## `NOT`
 negates a condition
+
+## `INNER JOIN`
+returns rows matching on a specified column that exists in more than one table
+
+# types of outer joins
+* `LEFT JOIN`
+* `RIGHT JOIN`
+* `FULL OUTER JOIN`
+
+## `LEFT JOIN`
+returns all of the records of the first table, but only returns rows of the second table that match on a specified column
+
+## `RIGHT JOIN`
+returns all of the records of the second table, but only returns rows of the first table that match on a specified column
+
+## `FULL OUTER JOIN`
+returns all records from both tables
+
+# aggregate functions
+* `COUNT` returns a single number that represents the number of rows returned from the query
+* `AVG` returns a single number that represents the average of the numerical data in a column
+* `SUM` returns a single number that represents the sum of the numerical data in a column
